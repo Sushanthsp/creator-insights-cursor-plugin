@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "creator-insights": {
+      "url": "https://api.creatorinsights.in/mcp"
+    }
+  }
+}

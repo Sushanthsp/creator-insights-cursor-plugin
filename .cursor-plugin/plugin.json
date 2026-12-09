@@ -1,0 +1,31 @@
+{
+  "name": "creator-insights",
+  "displayName": "Creator Insights",
+  "version": "1.3.0",
+  "description": "100+ social media scrapers for AI agents (zero proxies needed)—access live social data across 12+ networks, research viral videos & ads, repurpose in your brand voice, and publish across connected platforms.",
+  "author": {
+    "name": "Creator Insights"
+  },
+  "publisher": "Creator Insights",
+  "homepage": "https://creatorinsights.in",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": [
+    "social-media",
+    "publishing",
+    "creator-research",
+    "competitor-tracking",
+    "analytics"
+  ],
+  "category": "productivity",
+  "tags": [
+    "social-publishing",
+    "creator-research",
+    "saved-library",
+    "competitor-tracking",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "rules": "./rules/",
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "creator-insights-cursor",
+  "owner": {
+    "name": "Creator Insights"
+  },
+  "metadata": {
+    "description": "Official Creator Insights plugin for Cursor."
+  },
+  "plugins": [
+    {
+      "name": "creator-insights",
+      "source": "./",
+      "description": "100+ public social media scrapers for AI agents (zero proxies needed)—research winning posts, Reels/Shorts, transcripts & Ad Libraries, repurpose in your brand voice, and publish across connected platforms."
+    }
+  ]
+}
