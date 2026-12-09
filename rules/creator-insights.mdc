@@ -1,0 +1,11 @@
+---
+description: Creator Insights workflow guardrails for all live MCP tools discovered via tools/list (Workspaces, Publishing, Saved Library, Video Inspiration, Creator Audits, Competitor Tracking, and Scrapers).
+alwaysApply: true
+---
+
+- **Workspace First (Before Deductions)**: Always call `list_workspaces` first when a verified `workspace` ID is not yet established, reuse that canonical `workspace` ID across follow-up calls, and check `get_workspace_credit_usage` (`summary.canSpendNow`) before paid or workspace-scoped runs.
+- Discover all tools and newly added backend options dynamically from live MCP `tools/list` and server `instructions`.
+- Keep Saved Library tools (`list_saved_folders`, `create_saved_folder`, `rename_saved_folder`, `delete_saved_folder`, `list_saved_videos`, `get_saved_video`, `save_video_to_library`, `assign_saved_video_folders`, `delete_saved_video`) strictly separate from Workspaces settings/context tools.
+- Prepare drafts (`is_draft: true`) unless the user explicitly confirms content, target account, and timing.
+- Never pass `upload_url` as media or call `import_video_to_gcp` on YouTube URLs.
+- Prefer `find_popular_videos` over raw `search_*` scrapers for popular-video inspiration unless raw platform scraping is explicitly requested.
